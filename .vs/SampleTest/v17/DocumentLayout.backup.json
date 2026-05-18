@@ -1,0 +1,477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Hemavathi\\READ\\SampleTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\productlisttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\productlisttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\orderhistorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\orderhistorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\filterproductstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\filterproductstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\pages\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:pages\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\cartupdatetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\cartupdatetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\addtocarttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\addtocarttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\tests\\searchproducttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:tests\\searchproducttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\headercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\headercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\core\\base\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:core\\base\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\core\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:core\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\core\\config\\appsettings.buggy.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:core\\config\\appsettings.buggy.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\output.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:output.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\sampletest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:sampletest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\core\\base\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:core\\base\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\cartitemcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\cartitemcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\productgridcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\productgridcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\productcardcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\productcardcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\pages\\orderhistorypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:pages\\orderhistorypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\filtersidebarcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\filtersidebarcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\pages\\productdetailspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:pages\\productdetailspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|c:\\hemavathi\\read\\sampletest\\components\\footercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F27E423-6180-4586-80D0-F845CFA7B9BB}|SampleTest.csproj|solutionrelative:components\\footercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "Pages\\LoginPage.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAxwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T20:33:49.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SearchProductTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\SearchProductTests.cs",
+              "RelativeDocumentMoniker": "Tests\\SearchProductTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\SearchProductTests.cs",
+              "RelativeToolTip": "Tests\\SearchProductTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:45:54.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartUpdateTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\CartUpdateTests.cs",
+              "RelativeDocumentMoniker": "Tests\\CartUpdateTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\CartUpdateTests.cs",
+              "RelativeToolTip": "Tests\\CartUpdateTests.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv10AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:27:28.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductListTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\ProductListTests.cs",
+              "RelativeDocumentMoniker": "Tests\\ProductListTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\ProductListTests.cs",
+              "RelativeToolTip": "Tests\\ProductListTests.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:11:05.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddToCartTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\AddToCartTests.cs",
+              "RelativeDocumentMoniker": "Tests\\AddToCartTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\AddToCartTests.cs",
+              "RelativeToolTip": "Tests\\AddToCartTests.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAqwFkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T14:06:49.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CheckoutTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\CheckoutTests.cs",
+              "RelativeDocumentMoniker": "Tests\\CheckoutTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\CheckoutTests.cs",
+              "RelativeToolTip": "Tests\\CheckoutTests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:20:18.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomePage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\HomePage.cs",
+              "RelativeDocumentMoniker": "Pages\\HomePage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\HomePage.cs",
+              "RelativeToolTip": "Pages\\HomePage.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:56:26.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FilterProductsTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\FilterProductsTests.cs",
+              "RelativeDocumentMoniker": "Tests\\FilterProductsTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\FilterProductsTests.cs",
+              "RelativeToolTip": "Tests\\FilterProductsTests.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T13:09:54.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\LoginTests.cs",
+              "RelativeDocumentMoniker": "Tests\\LoginTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\LoginTests.cs",
+              "RelativeToolTip": "Tests\\LoginTests.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAkwDYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:53:34.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderHistoryTests.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\OrderHistoryTests.cs",
+              "RelativeDocumentMoniker": "Tests\\OrderHistoryTests.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Tests\\OrderHistoryTests.cs",
+              "RelativeToolTip": "Tests\\OrderHistoryTests.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:53:17.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HeaderComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\HeaderComponent.cs",
+              "RelativeDocumentMoniker": "Components\\HeaderComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\HeaderComponent.cs",
+              "RelativeToolTip": "Components\\HeaderComponent.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:59:08.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseTest.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Base\\BaseTest.cs",
+              "RelativeDocumentMoniker": "Core\\Base\\BaseTest.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Base\\BaseTest.cs",
+              "RelativeToolTip": "Core\\Base\\BaseTest.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA3wCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:52:19.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Config\\appsettings.json",
+              "RelativeDocumentMoniker": "Core\\Config\\appsettings.json",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Config\\appsettings.json",
+              "RelativeToolTip": "Core\\Config\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-10T17:55:21.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfigReader.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Utilities\\ConfigReader.cs",
+              "RelativeDocumentMoniker": "Utilities\\ConfigReader.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Utilities\\ConfigReader.cs",
+              "RelativeToolTip": "Utilities\\ConfigReader.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:57:09.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Buggy.json",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Config\\appsettings.Buggy.json",
+              "RelativeDocumentMoniker": "Core\\Config\\appsettings.Buggy.json",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Config\\appsettings.Buggy.json",
+              "RelativeToolTip": "Core\\Config\\appsettings.Buggy.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T11:17:27.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "output.txt",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\output.txt",
+              "RelativeDocumentMoniker": "output.txt",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\output.txt",
+              "RelativeToolTip": "output.txt",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-15T10:12:54.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CheckoutPage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\CheckoutPage.cs",
+              "RelativeDocumentMoniker": "Pages\\CheckoutPage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\CheckoutPage.cs",
+              "RelativeToolTip": "Pages\\CheckoutPage.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIAzwBsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:57:12.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SampleTest.csproj",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\SampleTest.csproj",
+              "RelativeDocumentMoniker": "SampleTest.csproj",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\SampleTest.csproj",
+              "RelativeToolTip": "SampleTest.csproj",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-10T12:47:10.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Base\\BasePage.cs",
+              "RelativeDocumentMoniker": "Core\\Base\\BasePage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Core\\Base\\BasePage.cs",
+              "RelativeToolTip": "Core\\Base\\BasePage.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:52:01.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItemComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\CartItemComponent.cs",
+              "RelativeDocumentMoniker": "Components\\CartItemComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\CartItemComponent.cs",
+              "RelativeToolTip": "Components\\CartItemComponent.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:05:52.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T13:45:19.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductCardComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\ProductCardComponent.cs",
+              "RelativeDocumentMoniker": "Components\\ProductCardComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\ProductCardComponent.cs",
+              "RelativeToolTip": "Components\\ProductCardComponent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAvwA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:02:43.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductGridComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\ProductGridComponent.cs",
+              "RelativeDocumentMoniker": "Components\\ProductGridComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\ProductGridComponent.cs",
+              "RelativeToolTip": "Components\\ProductGridComponent.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAvwBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:01:52.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderHistoryPage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\OrderHistoryPage.cs",
+              "RelativeDocumentMoniker": "Pages\\OrderHistoryPage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\OrderHistoryPage.cs",
+              "RelativeToolTip": "Pages\\OrderHistoryPage.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAABBwEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:52:45.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FilterSidebarComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\FilterSidebarComponent.cs",
+              "RelativeDocumentMoniker": "Components\\FilterSidebarComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\FilterSidebarComponent.cs",
+              "RelativeToolTip": "Components\\FilterSidebarComponent.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:04:03.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductDetailsPage.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\ProductDetailsPage.cs",
+              "RelativeDocumentMoniker": "Pages\\ProductDetailsPage.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Pages\\ProductDetailsPage.cs",
+              "RelativeToolTip": "Pages\\ProductDetailsPage.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvyMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:56:42.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FooterComponent.cs",
+              "DocumentMoniker": "C:\\Hemavathi\\READ\\SampleTest\\Components\\FooterComponent.cs",
+              "RelativeDocumentMoniker": "Components\\FooterComponent.cs",
+              "ToolTip": "C:\\Hemavathi\\READ\\SampleTest\\Components\\FooterComponent.cs",
+              "RelativeToolTip": "Components\\FooterComponent.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:01:48.877Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
